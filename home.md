@@ -20,12 +20,36 @@ the auther system will provide a simple web and api interface for user managemen
 
 ## modes of operation
 
-* **normal**
-* **admin**
+* **normal**: the normal mode will be for personal information access. in essence this is where each user can view their own information (such as name, address, email, & provisioning). users in the normal mode will be able to edit their names, address, and email however they will not access provisioning.
+* **admin**: the admin mode will provide access to the management side of this application, provisioning, api management and more.
 
 ## use cases
 
-**work in progress**
+### user management
+
+#### case a: change personal information
+
+**Brief Description**: this case describes how a *normal* user would access their personal information within auther and update said information. 
+
+**Actors**: a normal user
+
+**Preconditions**:
+
+* the person who is attempting to change personal information already has an account login.
+* the user has at least user provisioning within auther.
+
+**Steps**:
+
+1. login to auther
+2. click on profile link/icon in a navigation bar
+3. see a listing of personal information
+4. click a button to edit the information.
+5. provides new information
+6. saves the personal information back to the system
+
+**Postconditions**:
+
+all of the new information provided will be stored back into the database for future use, the user will receive an email stating that there have been updates to personal information in auther. 
 
 ## purpose
 
