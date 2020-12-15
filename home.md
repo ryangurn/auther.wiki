@@ -31,7 +31,7 @@ the auther system will provide a simple web and api interface for user managemen
 
 **Brief Description**: this case describes how a *normal* user would access their personal information within auther and update said information. 
 
-**Actors**: a normal user
+**Actors**: a normal default user
 
 **Preconditions**:
 
@@ -50,6 +50,117 @@ the auther system will provide a simple web and api interface for user managemen
 **Postconditions**:
 
 all of the new information provided will be stored back into the database for future use, the user will receive an email stating that there have been updates to personal information in auther. 
+
+#### case b: add a user
+
+**Brief Description**: this case describes how *admin* users would be able to create a new account within auther.
+
+**Actors**: an administrator or higher
+
+**Preconditions**: 
+
+* the person who is attempting to create a user must have some information about the user to create. 
+  * email
+  * name
+  * birthdate
+  * (optional) phone number
+  * (optional) address
+* the person who is creating the account must not provide any information regarding password
+* the person who is creating the account can specify the accounts security level (ie: normal password, security questions, 2fa).
+
+**Steps**:
+
+1. login to auther
+2. navigate to the user management area.
+3. select an option to create a new user
+4. provide the required user information
+5. select a button to create the new user
+
+**Postconditions**:
+
+the information provided will be used to create a new account, and the new user will receive a welcome and setup account email. the user might be required to validate their email. 
+
+#### case c: reset a users password
+
+**Brief Description**: this case describes how an *admin* user would be able to reset the password for another user.
+
+**Actors**: an administrator or higher
+
+**Preconditions**: 
+
+* the requestor must know their own password to request the resetting of a password for any user.
+* if 2fa or security questions are enabled the user (whose password is being reset) must provide additional information.
+* the account holders birthdate might be requested
+* details about the account access might be requested.
+
+**Steps**: 
+
+1. login to auther
+2. navigate to the user management area.
+3. select the user that you want to reset the password for
+4. provide current users password to confirm authorization
+5. email sent to user (whose password was reset) to provide new information
+6. user will provide new password to their account via auther
+
+**Postconditions**:
+
+the admin user will have completed the request for a new password, the user will have provided the new password along with additional security information. 
+
+#### case d: update user
+
+**Brief Description**: this case describes how an *admin* user would be able to update a single user's account information. 
+
+**Actors**: an administrator or higher
+
+**Preconditions**:
+
+* a users birthdate can only be changed up to 3 times.
+* a users email can only be changed at most 4 times per year. 
+* after enabling 2fa, there is no way to turn it off after 2 weeks of it being enabled.
+  * changing the phone number will not affect trusted phone numbers and devices
+* updating security questions will not be possible by administrators
+* the administrator will need to know the updated information that they wish to submit
+  * name
+  * email
+  * birthdate
+  * phone number
+  * address
+
+**Steps**:
+
+1. login to auther
+2. navigate to the user management area.
+3. select the user that you want to update information for
+4. fill in the new information
+5. select a button to save the new information
+
+**Postconditions:**
+
+the users information will be updated and saved back to the system. depending on that users notification settings they may receive an email. 
+
+#### case e: bulk update users
+
+**Brief Description**:
+
+**Actors**:
+
+**Preconditions**:
+
+**Steps**:
+
+**Postconditions:**
+
+#### case f: delete user
+
+**Brief Description**:
+
+**Actors**:
+
+**Preconditions**:
+
+**Steps**:
+
+**Postconditions:**
 
 ## purpose
 
