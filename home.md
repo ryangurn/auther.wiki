@@ -158,19 +158,71 @@ the users information will be updated and saved back to the system. depending on
 
 **Steps**:
 
-**Postconditions:**
+1. login to auther
+2. navigate to the user management area.
+3. click a button to upload a bulk file
+4. view headers from file and match with system attributes
+5. view single paginated view of changes before applying
+6. click button to apply all changes, or cancel
+
+**Postconditions:** 
+
+the information for each of the users updated will be stored back to the system, this information will start being used as actionable information after verification of phone, and email.
 
 #### case f: delete user
 
-**Brief Description**:
+**Brief Description**: this use case describes how an *admin* user would go through the process of deleting a user
 
-**Actors**:
+**Actors**: an administrator or higher
 
 **Preconditions**:
 
+* the administrator will be asked to provide their password to verify the deletion
+
 **Steps**:
 
+1. login to auther
+2. nagivate to the user management area.
+3. click update on the user that is being deleted.
+4. find the delete user section and click delete.
+5. provide password to confirm
+
 **Postconditions:**
+
+the user will be deleted from the system along with all related metadata, all access for that user will be revoked.
+
+#### case g: bulk change role
+
+**Brief Description:** the use case describes how an administrator would change the roles of multiple users at the same time.
+
+**Actors**: an administrator or higher
+
+**Preconditions**:
+
+* the administrator must know all the users that they desire to change the role for.
+
+**Steps**:
+
+1. login to auther
+2. navigate to the user management area.
+3. click on the checkbox to the side of each user to update roles for
+4. click 'update roles'
+5. the administrator will see a list of selected users and be able change roles
+6. click on an update button
+
+**Postconditions**:
+
+the users will all have updated roles and thus different access to this system along with the various connected microservices.
+
+### roles management
+
+#### case h: create a role
+
+#### case i: add new permissions to a role
+
+#### case j: update a role
+
+### api data management
 
 ## purpose
 
