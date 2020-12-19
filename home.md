@@ -292,6 +292,8 @@ the updated role information will be saved to the system and immediately take ef
 
 ### api data management
 
+this section of uses cases is a work in progress, and will be filled in later. there needs to be more thought put into this section of the application before committing to anything. 
+
 ## purpose
 
 * provide core authentication services to a variety of microservices that are connected throughout the system
