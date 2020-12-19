@@ -193,7 +193,7 @@ the user will be deleted from the system along with all related metadata, all ac
 
 #### case g: bulk change role
 
-**Brief Description:** the use case describes how an administrator would change the roles of multiple users at the same time.
+**Brief Description:** this use case describes how an administrator would change the roles of multiple users at the same time.
 
 **Actors**: an administrator or higher
 
@@ -218,39 +218,77 @@ the users will all have updated roles and thus different access to this system a
 
 #### case h: create a role
 
-**Brief Description**:
+**Brief Description**: this usecase describes how an administrato would create a new role within auther
 
-**Actors**:
-
-**Preconditions**:
-
-**Steps**:
-
-**Postconditions**:
-
-#### case i: add new permissions to a role
-
-**Brief Description**:
-
-**Actors**:
+**Actors**: an administrator or higher
 
 **Preconditions**:
 
+* the administrator has a name in mind for the role
+* the administrator knows the permissions that they wish to assign to the role
+
 **Steps**:
 
+1. login to auther
+2. navigate to the role management area
+3. in the roles panel click on a create button to create the role
+4. the user will be prompted with a form asking for the following information
+   1. Name of the role
+   2. Permissions that are applied to the role
+5. the user will need to click a create button at the bottom of the form to save
+
 **Postconditions**:
+
+the new role will be created and each of the selected permissions will be applied to the role, any users that end up having this role will have the permissions that are applied to the role.
+
+#### case i: add new permission(s) to a role
+
+**Brief Description**: this usecase describes how a user would add a new permission to a role after a role has already been created in the system.
+
+**Actors**: an administrator or higher
+
+**Preconditions**: 
+
+* the administrator will need to know which role they which to add a permission to
+* the administrator will need to know which permission(s) they wish to apply
+
+**Steps**:
+
+1. login to auther
+2. navigate to the role management area
+3. in the roles list select update in the row that corresponds to the role desired
+4. on the update page there will be a section to apply a permission to the role
+5. select the permission(s) that need to be applied
+6. the user will need to click a save button to apply the changes
+
+**Postconditions**:
+
+the permission(s) will be applied to the role within the system and in tern all users that have the role will now have the updated permissions.
 
 #### case j: update a role
 
-**Brief Description**:
+**Brief Description**: this usecase will describe the process of updating a roles information, such as the name or guard.
 
-**Actors**:
+**Actors**: an administrator or higher
 
 **Preconditions**:
 
+* the administrator will need to know which role they wish to update
+* the administrator will need to provide the following information
+  * a new name
+  * a different guard that the role applies to
+
 **Steps**:
 
+1. login to auther
+2. navigate to the role management area
+3. in the roles list select update in the row that corresponds to the role desired
+4. on the update page there will be a section to update the roles basic information, the administrator will need to provide the updated values
+5. then to save changes there will be an update button.
+
 **Postconditions**:
+
+the updated role information will be saved to the system and immediately take effect within the role system.
 
 ### api data management
 

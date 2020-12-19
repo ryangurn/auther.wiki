@@ -1,5 +1,7 @@
 # specific requirements
 
+this section of the document will mainly refer to the api's specific requirements as well as the logic that will allow auther to communicate with the other microservices.
+
 ## external interfaces
 
 1. **Name**:
