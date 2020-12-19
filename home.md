@@ -146,6 +146,16 @@ the users information will be updated and saved back to the system. depending on
 
 **Preconditions**:
 
+* the administrator will need to have a normalized file of the updated content (something like a csv or xlxs)
+* the administrator will only be able to edit the following fields for each user
+  * name
+  * email (up to 4 times per year)
+  * birthdate (up to 3 times total)
+  * phone number
+  * address
+* changing the phone number will not affect trusted phone numbers and devices
+* changing the email address will require an email verification 
+
 **Steps**:
 
 **Postconditions:**
