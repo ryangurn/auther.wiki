@@ -140,9 +140,9 @@ the users information will be updated and saved back to the system. depending on
 
 #### case e: bulk update users
 
-**Brief Description**:
+**Brief Description**: this use case describes how an *admin* user would be able to update many users at the same time.
 
-**Actors**:
+**Actors**: an administrator or higher
 
 **Preconditions**:
 
