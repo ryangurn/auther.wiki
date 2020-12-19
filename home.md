@@ -218,9 +218,39 @@ the users will all have updated roles and thus different access to this system a
 
 #### case h: create a role
 
+**Brief Description**:
+
+**Actors**:
+
+**Preconditions**:
+
+**Steps**:
+
+**Postconditions**:
+
 #### case i: add new permissions to a role
 
+**Brief Description**:
+
+**Actors**:
+
+**Preconditions**:
+
+**Steps**:
+
+**Postconditions**:
+
 #### case j: update a role
+
+**Brief Description**:
+
+**Actors**:
+
+**Preconditions**:
+
+**Steps**:
+
+**Postconditions**:
 
 ### api data management
 
