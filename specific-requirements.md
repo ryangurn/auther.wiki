@@ -6,26 +6,17 @@ this section of the document will mainly refer to the api's specific requirement
 
 1. **Name**:
    **Description**:
-
    **Souce of Input**:
-
    **Destination of Output**:
    **Valid Range**:
-
    **Units**:
-
    **Data Formats**:
-
 2. **Name**:
    **Description**:
-
    **Souce of Input**:
-
    **Destination of Output**:
    **Valid Range**:
-
    **Units**:
-
    **Data Formats**:
 
 ## functions
